@@ -1479,9 +1479,17 @@ details.tabla th + th {
   display: grid;
   gap: 18px;
 }
+.cab--centro {
+  text-align: center;
+  margin-inline: auto;
+}
 @media (min-width: 900px) {
   .clin {
     grid-template-columns: 1fr 1fr;
+  }
+  .clin.clin--unica {
+    grid-template-columns: minmax(0, 620px);
+    justify-content: center;
   }
 }
 .clin article {
