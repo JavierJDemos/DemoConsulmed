@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="es-AR">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="config.js"></script>
+<title>Consulmed · Gerenciamiento odontológico por cápita para prepagas y obras sociales</title>
+<meta name="description" content="Gerenciamos por cápita la odontología de prepagas y obras sociales: red nacional de prestadores, validación en línea, auditoría y liquidación en un sistema propio, con la marca de su organización.">
+<link rel="icon" href="assets/marca/avatar-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com/"><link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="eco">
+  <div class="eco">
+    <div class="c">
+      <div class="eco__guardia">
+        <i></i>
+        <a class="eco__guardia-link" href="guardia.html">
+          <span class="txt-desk">Guardia odontológica 24 h</span>
+          <span class="txt-mob">Guardia 24 hs</span>
+        </a>
+        <span class="eco__sep" aria-hidden="true">·</span>
+        <a class="eco__guardia-tel" href="tel:01152174400">(011) 5217-4400</a>
+      </div>
+    <nav aria-label="Áreas de Consulmed">
+      <a href="index.html">Gerenciamiento</a>
+      <a href="clinicas.html" aria-current="page">Clínicas</a>
+      <a href="odontologos.html">Odontólogos</a>
+      <a href="pacientes.html">Pacientes</a>
+    </nav>
+    </div>
+  </div>
+<div class="oscuro" id="inicio">
+  
+  <header><div class="c">
+    <a class="logo" href="#"><img src="assets/marca/logo-blanco.png" alt="Consulmed" width="956" height="233"></a>
+
+    <div class="cab-acc">
+
+      
+    </div>
+  </div></header>
+
+<!-- Clinicas -->
+<section id="clinicas"><div class="c">
+  <div class="cab" style="margin-bottom:28px"><p class="mono">Nuestras clínicas</p></div>
+  <div class="clin">
+    <article><figure class="clin__foto"><img src="assets/clinica-ayacucho7b30.jpg?v=4" alt="Fachada de la Clínica Ayacucho, en Ayacucho 1314" width="1200" height="935" style="object-position:center 42%" loading="lazy"></figure>
+      <h3>Clínica Ayacucho</h3>
+      <dl><dt>Barrio</dt><dd>Recoleta</dd><dt>Dirección</dt><dd>Ayacucho 1314, CABA</dd><dt>Horario</dt><dd>Lunes a Viernes de 8 a 20 h. Sábados de 8 a 18 h.</dd><dt>Servicios</dt><dd>Todas las especialidades y posibilidades de financiación de tratamientos.</dd></dl>
+      <a class="estado" href="guardia.html"><i></i>Guardia 24 h, los 365 días</a>
+      <div class="acc"><a class="btn btn--azul" href="https://pacientes.consulmed.app/">Turnos online</a><a class="btn btn--claro" href="https://www.google.com/maps/search/?api=1&amp;query=Ayacucho+1314,+CABA">Cómo llegar</a></div></article>
+    <article><figure class="clin__foto"><img src="assets/clinica-belgrano30f4.jpg?v=3" alt="Fachada de la Clínica Belgrano, en Ciudad de la Paz 1808, primer piso" width="798" height="532" loading="lazy"></figure>
+      <h3>Clínica Belgrano</h3>
+      <dl><dt>Barrio</dt><dd>Belgrano</dd><dt>Dirección</dt><dd>Ciudad de la Paz 1808, 1° piso, CABA</dd><dt>Horario</dt><dd>Lunes a viernes de 8 a 20 h.</dd><dt>Servicios</dt><dd>Todas las especialidades y posibilidades de financiación de tratamientos.</dd></dl>
+      <span ></span>
+      <div class="acc"><a class="btn btn--azul" href="https://pacientes.consulmed.app/">Turnos online</a><a class="btn btn--claro" href="https://www.google.com/maps/search/?api=1&amp;query=Ciudad+de+la+Paz+1808,+CABA">Cómo llegar</a></div></article>
+  </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+<footer><div class="c">
+  <img src="assets/marca/logo-blanco.png" alt="Consulmed" width="956" height="233">
+  <p>© 2026 Consulmed Emprendimientos Odontológico S.A.<br>25 de Mayo 267, 1°, CABA</p>
+  <ul><li><a href="https://qr.afip.gob.ar/?qr=CNf7ANS66K2lRKofutPu_g,,">Data fiscal</a></li><li><a href="DNproteccionDatosPersonales.jpg">Protección de datos personales</a></li></ul>
+</div></footer>
+
+<script src="assets/novedades5e1f.js?v=2"></script>
+<script>
+// Respaldo por si no carga novedades.js
+window.el = window.el || function (tag, clase, texto) {
+  var e = document.createElement(tag); if (clase) e.className = clase; if (texto != null) e.textContent = texto; return e;
+};
+// Ida y vuelta por los vínculos del mapa: verde hacia Consulmed, blanco desde Consulmed (sin animación si se pidió menos movimiento)
+(function () {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var g = document.querySelector(".mapa__pac"); if (!g) return;
+  var viajes = [];
+  [].slice.call(document.querySelectorAll(".mapa__vinc path")).forEach(function (p, i) {
+    var L = p.getTotalLength(), dur = 2600 + L * 8;
+    [false, true].forEach(function (sale) {
+      var c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      c.setAttribute("r", "2"); if (sale) c.setAttribute("class", "sale"); g.appendChild(c);
+      viajes.push({ p: p, c: c, L: L, dur: dur, off: i * 370 + (sale ? dur / 2 : 0), sale: sale });
+    });
+  });
+  function cuadro(t) {
+    viajes.forEach(function (v) {
+      var k = ((t + v.off) % v.dur) / v.dur, pt = v.p.getPointAtLength(v.L * (v.sale ? k : 1 - k));
+      v.c.setAttribute("cx", pt.x.toFixed(1)); v.c.setAttribute("cy", pt.y.toFixed(1));
+    });
+    requestAnimationFrame(cuadro);
+  }
+  requestAnimationFrame(cuadro);
+})();
+
+// Cómo funciona: los pasos aparecen de a uno y después el paso activo va avanzando
+[].slice.call(document.querySelectorAll(".flujo")).forEach(function (flujo) {
+  var pasos = [].slice.call(flujo.querySelectorAll(".paso")), fill = flujo.querySelector(".flujo__fill");
+  var horizontal = window.matchMedia("(min-width: 1000px)");
+  var actual = -1, timer = null, pausa = false, arranco = false;
+  function ir(i) {
+    actual = i;
+    pasos.forEach(function (p, j) { p.classList.toggle("activo", j === i); p.classList.toggle("hecho", j <= i); });
+    var pct = (i / (pasos.length - 1) * 100) + "%";
+    fill.style.width = horizontal.matches ? pct : "100%";
+    fill.style.height = horizontal.matches ? "100%" : pct;
+  }
+  horizontal.addEventListener("change", function () { if (actual >= 0) ir(actual); });
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) { ir(pasos.length - 1); return; }
+  flujo.classList.add("anim");
+  function bucle() { clearInterval(timer); timer = setInterval(function () { if (!pausa) ir((actual + 1) % pasos.length); }, 3400); }
+  new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) { clearInterval(timer); return; }
+      if (arranco) { bucle(); return; }
+      arranco = true;
+      pasos.forEach(function (p, j) { setTimeout(function () { p.classList.add("visto"); ir(j); if (j === pasos.length - 1) bucle(); }, 300 + j * 800); });
+    });
+  }, { threshold: 0.35 }).observe(flujo);
+  pasos.forEach(function (p, j) {
+    p.addEventListener("mouseenter", function () { if (arranco) { pausa = true; ir(j); } });
+    p.addEventListener("mouseleave", function () { pausa = false; });
+  });
+});
+
+// Plataforma: los módulos aparecen de a uno y después se van encendiendo en orden
+(function () {
+  var dia = document.querySelector(".diagrama"); if (!dia) return;
+  var nodos = [].slice.call(dia.querySelectorAll(".nodo")), nucleo = dia.querySelector(".nucleo");
+  var actual = -1, timer = null, pausa = false, arranco = false;
+  function ir(i) {
+    actual = i;
+    nodos.forEach(function (n, j) { n.classList.toggle("activo", j === i); });
+    nucleo.classList.remove("latido"); void nucleo.offsetWidth; nucleo.classList.add("latido");
+    setTimeout(function () { nucleo.classList.remove("latido"); }, 1300);
+  }
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+  dia.classList.add("anim");
+  function bucle() { clearInterval(timer); timer = setInterval(function () { if (!pausa) ir((actual + 1) % nodos.length); }, 3000); }
+  new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) { clearInterval(timer); return; }
+      if (arranco) { bucle(); return; }
+      arranco = true;
+      nodos.forEach(function (n, j) { setTimeout(function () { n.classList.add("visto"); ir(j); if (j === nodos.length - 1) bucle(); }, 300 + j * 550); });
+    });
+  }, { threshold: 0.3 }).observe(dia);
+  nodos.forEach(function (n, j) {
+    n.addEventListener("mouseenter", function () { if (arranco) { pausa = true; ir(j); } });
+    n.addEventListener("mouseleave", function () { pausa = false; });
+  });
+})();
+
+// Clientes: al tocar un logo (celular) frena su fila y se ve en color; tocando afuera sigue
+(function () {
+  var filas = [].slice.call(document.querySelectorAll(".marquesina")); if (!filas.length) return;
+  function soltar() { [].forEach.call(document.querySelectorAll(".marquesina li.foco"), function (li) { li.classList.remove("foco"); }); filas.forEach(function (f) { f.classList.remove("frenada"); }); }
+  filas.forEach(function (f) {
+    f.addEventListener("click", function (e) {
+      var li = e.target.closest("li"); if (!li) return;
+      var ya = li.classList.contains("foco"); soltar();
+      if (!ya) { li.classList.add("foco"); f.classList.add("frenada"); }
+      e.stopPropagation();
+    });
+    f.addEventListener("mouseleave", soltar);
+  });
+  document.addEventListener("click", soltar);
+})();
+
+// Navegación al pie de cada sección: Inicio, anterior y siguiente
+(function () {
+  var NOMBRES = { capita: "Por qué cápita", "como-funciona": "Cómo funciona", plataforma: "Plataforma", soluciones: "Soluciones", clientes: "Clientes", clinicas: "Clínicas", prestadores: "Sume su consultorio", novedades: "Novedades", contacto: "Contacto" };
+  var secciones = [].slice.call(document.querySelectorAll("section[id]")).filter(function (s) { return NOMBRES[s.id]; });
+  var ICONOS = { inicio: "M12 19V5M5 12l7-7 7 7", ant: "M18 15l-6-6-6 6", sig: "M6 9l6 6 6-6" };
+  function link(href, texto, icono, etiqueta) {
+    var a = el("a"); a.href = href; a.setAttribute("aria-label", etiqueta);
+    var svg = document.createElementNS("http://www.w3.org/2000/svg", "svg"), p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true"); p.setAttribute("d", ICONOS[icono]); svg.appendChild(p);
+    a.appendChild(svg); a.appendChild(document.createTextNode(texto)); return a;
+  }
+  secciones.forEach(function (s, i) {
+    var nav = el("nav", "c secnav"); nav.setAttribute("aria-label", "Navegar entre secciones");
+    nav.appendChild(link("#inicio", "Inicio", "inicio", "Volver al inicio"));
+    if (i > 0) nav.appendChild(link("#" + secciones[i - 1].id, "Anterior", "ant", "Sección anterior: " + NOMBRES[secciones[i - 1].id]));
+    if (i < secciones.length - 1) nav.appendChild(link("#" + secciones[i + 1].id, "Siguiente", "sig", "Sección siguiente: " + NOMBRES[secciones[i + 1].id]));
+    s.appendChild(nav);
+  });
+})();
+
+// Los formularios van al back (api/publico/sitio/*), que manda el mail al área. La URL de la API la deja /config.js
+// (la arma el deploy según el entorno). Responde {error, mensaje}: si falla, el mensaje del back se muestra tal cual.
+function enviarFormulario(cual, form) {
+  return fetch((window.SITIO_API || '') + '/publico/sitio/' + cual, {
+    method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' }
+  }).then(function (r) {
+    return r.json().catch(function () { return { error: true }; }).then(function (j) {
+      if (r.status === 429) throw new Error('Recibimos varios envíos seguidos. Espere unos minutos y pruebe de nuevo.');
+      if (!r.ok || j.error) throw new Error(j.mensaje || '');
+      return j;
+    });
+  });
+}
+
+// Quiero sumarme: ventana con formulario y CV (PDF), se envía al back, que lo manda a prestaciones@
+(function () {
+  var dlg = document.getElementById("dlg-sumarme"), f = document.getElementById("form-sumarme");
+  var abrir = document.getElementById("abrir-sumarme"); if (!dlg || !abrir) return;
+  var aviso = document.getElementById("sumarme-aviso"), btn = document.getElementById("sumarme-enviar");
+  var cv = f.elements.cv, cvTxt = document.getElementById("cv-nombre"), caja = cv.closest(".archivo");
+  var TEXTO_CV = cvTxt.textContent, AVISO = aviso.textContent;
+  abrir.addEventListener("click", function () { dlg.showModal(); f.elements.nombre.focus(); });
+  [].forEach.call(dlg.querySelectorAll("[data-cerrar]"), function (b) { b.addEventListener("click", function () { dlg.close(); }); });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+  function err(campo, texto) {
+    var label = campo.closest("label"), e = label.querySelector(".err"), marca = campo.type === "file" ? caja : campo;
+    if (!texto) { marca.classList.remove("invalido"); if (e) e.remove(); return; }
+    marca.classList.add("invalido"); if (!e) { e = el("small", "err"); label.appendChild(e); } e.textContent = texto;
+  }
+  function validarCv() {
+    var a = cv.files[0];
+    if (!a) return "Adjunte su CV.";
+    if (!/\.pdf$/i.test(a.name)) return "El CV tiene que ser PDF.";
+    if (a.size > 5 * 1024 * 1024) return "El CV pesa más de 5 MB.";
+    return "";
+  }
+  cv.addEventListener("change", function () {
+    cvTxt.textContent = cv.files[0] ? cv.files[0].name : TEXTO_CV;
+    err(cv, cv.files[0] ? validarCv() : "");
+  });
+  var OBLIG = { nombre: "Complete su nombre y apellido.", localidad: "Complete localidad y provincia.", email: "Complete su email.", telefono: "Complete su teléfono." };
+  Object.keys(OBLIG).forEach(function (n) { f.elements[n].addEventListener("input", function () { if (this.classList.contains("invalido")) err(this, ""); }); });
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    aviso.className = "aviso"; aviso.textContent = AVISO;
+    var primero = null;
+    Object.keys(OBLIG).forEach(function (n) {
+      var c = f.elements[n], v = c.value.trim();
+      var t = !v ? OBLIG[n] : (n === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? "Revise el email, por ejemplo nombre@consultorio.com." : "");
+      err(c, t); if (t && !primero) primero = c;
+    });
+    var tcv = validarCv(); err(cv, tcv); if (tcv && !primero) primero = cv;
+    if (primero) { primero.focus(); return; }
+    btn.disabled = true; btn.textContent = "Enviando…";
+    enviarFormulario("sumarme", f)
+      .then(function () {
+        f.reset(); cvTxt.textContent = TEXTO_CV;
+        aviso.className = "aviso ok"; aviso.textContent = "Recibimos sus datos. El área de Prestaciones se va a comunicar con usted.";
+        btn.textContent = "Enviado";
+      })
+      .catch(function (er) {
+        aviso.className = "aviso error";
+        aviso.textContent = (er && er.message ? er.message + " " : "No pudimos enviar los datos. ") + "También puede escribir a prestaciones@consulmed.com.ar.";
+        btn.disabled = false; btn.textContent = "Enviar";
+      });
+  });
+})();
+
+// Menú en celulares
+(function () {
+  var b = document.querySelector('.menu'), n = document.getElementById('nav');
+  b.addEventListener('click', function () {
+    var abierto = n.classList.toggle('abierto');
+    b.setAttribute('aria-expanded', String(abierto));
+  });
+  n.addEventListener('click', function (e) { if (e.target.tagName === 'A') { n.classList.remove('abierto'); b.setAttribute('aria-expanded', 'false'); } });
+  // En celular, cuando el encabezado sale de la pantalla queda fijo arriba
+  var cab = document.querySelector('header');
+  var fijar = function () { cab.classList.toggle('fija', window.innerWidth < 1080 && cab.getBoundingClientRect().bottom <= 0); };
+  window.addEventListener('scroll', fijar, { passive: true });
+  window.addEventListener('resize', fijar);
+  fijar();
+})();
+
+// Provincias como etiquetas con cruz
+(function () {
+  var PROV = ['CABA', 'Buenos Aires', 'Catamarca', 'Chaco', 'Chubut', 'Córdoba', 'Corrientes', 'Entre Ríos', 'Formosa', 'Jujuy',
+    'La Pampa', 'La Rioja', 'Mendoza', 'Misiones', 'Neuquén', 'Río Negro', 'Salta', 'San Juan', 'San Luis', 'Santa Cruz',
+    'Santa Fe', 'Santiago del Estero', 'Tierra del Fuego', 'Tucumán', 'Todo el país'];
+  var lista = document.getElementById('prov-lista'), caja = document.getElementById('chips');
+  var input = document.getElementById('prov-input'), valor = document.getElementById('prov-valor');
+  var elegidas = [];
+  var norm = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim(); };
+  PROV.forEach(function (p) { var o = document.createElement('option'); o.value = p; lista.appendChild(o); });
+  function pintar() {
+    lista.textContent = '';
+    PROV.forEach(function (p) { if (elegidas.indexOf(p) < 0) { var o = document.createElement('option'); o.value = p; lista.appendChild(o); } });
+    [].slice.call(caja.querySelectorAll('.chip')).forEach(function (c) { c.remove(); });
+    elegidas.forEach(function (p) {
+      var c = el('span', 'chip', p), b = el('button', null, '×');
+      b.type = 'button'; b.setAttribute('aria-label', 'Quitar ' + p);
+      b.addEventListener('click', function () { elegidas = elegidas.filter(function (x) { return x !== p; }); pintar(); input.focus(); });
+      c.appendChild(b); caja.insertBefore(c, input);
+    });
+    valor.value = elegidas.join(', ');
+    input.placeholder = elegidas.length ? 'Agregar otra' : 'Escriba o elija una provincia';
+  }
+  function agregar(texto, exacta) {
+    var t = norm(texto); if (!t) return false;
+    var p = PROV.filter(function (x) { return norm(x) === t; })[0] ||
+      (!exacta && PROV.filter(function (x) { return norm(x).indexOf(t) === 0; })[0]);
+    if (!p) return false;
+    if (elegidas.indexOf(p) < 0) elegidas.push(p);
+    input.value = ''; pintar(); return true;
+  }
+  // Safari (Mac/iPhone) termina de elegir la opción de la lista después del evento: si en ese mismo instante se rearma la
+  // lista, el primer clic no queda y había que tocar dos veces. Por eso se agrega un instante después, y también con 'change'.
+  function revisar() { setTimeout(function () { agregar(input.value, true); }, 0); }
+  input.addEventListener('input', revisar);
+  input.addEventListener('change', revisar);
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ',') { if (input.value.trim()) { e.preventDefault(); agregar(input.value, false); } }
+    if (e.key === 'Backspace' && !input.value && elegidas.length) { elegidas.pop(); pintar(); }
+  });
+  caja.addEventListener('click', function (e) { if (e.target === caja) input.focus(); });
+  input.addEventListener('limpiar', function () { elegidas = []; pintar(); });
+})();
+
+// Avisos propios de campos obligatorios (en lugar de los globos del navegador)
+var MENSAJES = { nombre: 'Complete su nombre y apellido.', cargo: 'Complete su cargo.', organizacion: 'Complete la organización.', afiliados: 'Elija la cantidad de beneficiarios.', email: 'Complete su email.' };
+function marcar(campo, texto) {
+  var label = campo.closest('label'), err = label.querySelector('.err');
+  if (!texto) { campo.classList.remove('invalido'); if (err) err.remove(); return; }
+  campo.classList.add('invalido');
+  if (!err) { err = el('small', 'err'); label.appendChild(err); }
+  err.textContent = texto;
+}
+function validar(f) {
+  var primero = null;
+  Object.keys(MENSAJES).forEach(function (n) {
+    var c = f.elements[n], v = c.value.trim(), texto = '';
+    if (!v) texto = MENSAJES[n];
+    else if (n === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) texto = 'Revise el email, por ejemplo nombre@empresa.com.';
+    marcar(c, texto);
+    if (texto && !primero) primero = c;
+  });
+  if (primero) primero.focus();
+  return !primero;
+}
+Object.keys(MENSAJES).forEach(function (n) {
+  var c = document.getElementById('form-comercial').elements[n];
+  c.addEventListener(c.tagName === 'SELECT' ? 'change' : 'input', function () { if (c.classList.contains('invalido')) marcar(c, ''); });
+});
+
+// Formulario comercial: se envía al back, que lo manda por mail a comercial@consulmed.com.ar
+document.getElementById('form-comercial').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = e.target, aviso = document.getElementById('form-aviso'), btn = document.getElementById('form-enviar');
+  aviso.className = 'aviso'; aviso.textContent = 'La consulta llega al área Comercial, que le responde por mail.';
+  if (!validar(f)) return;
+  btn.disabled = true; btn.textContent = 'Enviando…';
+  enviarFormulario('contacto', f)
+    .then(function () {
+      f.reset(); document.getElementById('prov-input').dispatchEvent(new Event('limpiar'));
+      aviso.className = 'aviso ok'; aviso.textContent = 'Recibimos su consulta. El área Comercial le va a responder por mail.';
+      btn.textContent = 'Enviado';
+    })
+    .catch(function (err) {
+      aviso.className = 'aviso error';
+      aviso.textContent = (err && err.message ? err.message + ' ' : 'No pudimos enviar la consulta. ') + 'También puede escribir a comercial@consulmed.com.ar.';
+      btn.disabled = false; btn.textContent = 'Enviar';
+    });
+});
+
+// Novedades: las trae /assets/novedades.js desde el portal (/novedades/, en este mismo sitio)
+window.pintarNovedades = function (notas) {
+  var f = document.getElementById('feed');
+  notas.forEach(function (n) {
+    var a = el('a'); a.href = n.url;
+    a.appendChild(el('small', null, n.seccion)); a.appendChild(el('h3', null, n.titulo)); a.appendChild(el('time', null, n.fecha));
+    f.appendChild(a);
+  });
+};
+</script>
+</body>
+
+<!-- Mirrored from https://consulmed.com.ar/ by HTTrack Website Copier/3.x [XR&CO], Thu, 31 Dec 2026 00:15:21 GMT -->
+</html>
